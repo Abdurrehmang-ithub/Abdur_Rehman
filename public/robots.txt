@@ -1,0 +1,6 @@
+# Robots.txt for Abdurrehman — Web Developer
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://abdurrehman-web-developer.vercel.app/sitemap.xml

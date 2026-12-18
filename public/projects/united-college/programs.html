@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programs - United Group of Colleges</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">
+                <img src="images/download.jfif" alt="UGC Logo">
+                <div class="logo-text">
+                    <h1>The United Group of Colleges</h1>
+                    <span>Shorkot City Campus</span>
+                </div>
+            </a>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="affiliation.html">Affiliation</a></li>
+                <li><a href="programs.html" class="active">Programs</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="admission.html" class="btn btn-primary">Apply Now</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero" style="min-height: 40vh; height: auto;">
+        <div class="container hero-content" style="justify-content: center; text-align: center;">
+            <div class="hero-text">
+                <h1>Our <span class="highlight">Academic Programs</span></h1>
+                <p class="sub-heading" style="border: none; padding: 0;">Building a Future of Excellence</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Intermediate Programs Section -->
+    <section class="admissions">
+        <div class="container">
+            <h2 class="section-title">Intermediate Programs (Higher Secondary)</h2>
+            <div class="programs-grid">
+                <!-- F.Sc Medical -->
+                <div class="program-card card-medical">
+                    <h3>F.Sc Pre-Medical</h3>
+                    <p style="margin-top: 10px; color: #eee; font-size: 0.9rem;">11th & 12th Grade</p>
+                    <p style="color: #eee; font-size: 0.9rem;">Biology, Physics, Chemistry</p>
+                </div>
+                <!-- F.Sc Engineering -->
+                <div class="program-card card-engineering">
+                    <h3>F.Sc Pre-Engineering</h3>
+                    <p style="margin-top: 10px; color: #eee; font-size: 0.9rem;">11th & 12th Grade</p>
+                    <p style="color: #eee; font-size: 0.9rem;">Maths, Physics, Chemistry</p>
+                </div>
+                <!-- ICS -->
+                <div class="program-card card-ics">
+                    <h3>ICS</h3>
+                    <p style="margin-top: 10px; color: #eee; font-size: 0.9rem;">Computer Science</p>
+                    <p style="color: #eee; font-size: 0.9rem;">Physics / Statistics / Economics</p>
+                </div>
+                <!-- FA IT -->
+                <div class="program-card card-fa">
+                    <h3>FA (Information Tech)</h3>
+                    <p style="margin-top: 10px; color: #eee; font-size: 0.9rem;">Humanities & IT</p>
+                    <p style="color: #eee; font-size: 0.9rem;">Computer Science, Education, etc.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bachelor Programs Section -->
+    <section class="bs-programs">
+        <div class="container">
+            <h2 class="section-title">Bachelor Programs (4 Years)</h2>
+            <div class="bs-grid">
+                <!-- BS Computer Science -->
+                <div class="bs-card">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>BS Computer Science (BSCS)</h3>
+                    <p style="color: #666; margin-top: 10px;">Focus on software engineering, algorithms, and artificial
+                        intelligence.</p>
+                </div>
+                <!-- BS IT -->
+                <div class="bs-card">
+                    <i class="fas fa-network-wired"></i>
+                    <h3>BS Information Technology</h3>
+                    <p style="color: #666; margin-top: 10px;">Specialized in network administration, cybersecurity, and
+                        IT systems management.</p>
+                </div>
+                <!-- BS English -->
+                <div class="bs-card">
+                    <i class="fas fa-book-open"></i>
+                    <h3>BS English</h3>
+                    <p style="color: #666; margin-top: 10px;">Explore literature, linguistics, and advanced
+                        communication skills.</p>
+                </div>
+                <!-- BS Mathematics -->
+                <div class="bs-card">
+                    <i class="fas fa-square-root-alt"></i>
+                    <h3>BS Mathematics</h3>
+                    <p style="color: #666; margin-top: 10px;">Advanced study of mathematical theories, statistics, and
+                        their modern applications.</p>
+                </div>
+                <!-- BS Business -->
+                <div class="bs-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>BS Business / Commerce</h3>
+                    <p style="color: #666; margin-top: 10px;">Prepare for the corporate world with a solid foundation in
+                        finance, marketing, and management.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="highlights" style="text-align: center;">
+        <div class="container">
+            <h2 class="section-title">Ready to Start?</h2>
+            <p style="color: white; margin-bottom: 30px; font-size: 1.1rem;">Take the first step towards your career
+                today.</p>
+            <a href="admission.html" class="btn btn-cta">Apply Online Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <section id="contact" class="footer">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <h3>United Group of Colleges</h3>
+                <p>Shorkot City Campus</p>
+                <div class="contact-details">
+                    <p><i class="fas fa-map-marker-alt"></i>Shorkot City Campus</p>
+                    <p><i class="fas fa-phone"></i> 0301-6253213</p>
+                    <p><i class="fas fa-phone"></i> 0307-4665764</p>
+                </div>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 United Group of Colleges - Shorkot City Campus. All Rights Reserved.</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

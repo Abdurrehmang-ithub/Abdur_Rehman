@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://abdurrehman-web-developer.vercel.app/</loc>
+    <lastmod>2026-10-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://abdurrehman-web-developer.vercel.app/profile.jpg</image:loc>
+      <image:title>Abdurrehman — Web Developer</image:title>
+      <image:caption>Profile photo of Abdurrehman, Web Developer</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://abdurrehman-web-developer.vercel.app/projects/maven-ai-thumbnail.png</image:loc>
+      <image:title>Maven AI Lead Generation Dashboard</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://abdurrehman-web-developer.vercel.app/projects/pso-erp-thumbnail.png</image:loc>
+      <image:title>PSO Fuel Station ERP System</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://abdurrehman-web-developer.vercel.app/projects/al-madina-thumbnail.png</image:loc>
+      <image:title>AL Madina Traders E-Commerce</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://abdurrehman-web-developer.vercel.app/projects/luxe-thumbnail.png</image:loc>
+      <image:title>LUXE Luxury E-Commerce Store</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://abdurrehman-web-developer.vercel.app/projects/united-college-thumbnail.png</image:loc>
+      <image:title>United Group of Colleges Website</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://abdurrehman-web-developer.vercel.app/projects/u-reel-thumbnail.png</image:loc>
+      <image:title>U Reel Studio Showcase</image:title>
+    </image:image>
+  </url>
+</urlset>

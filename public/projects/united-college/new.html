@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>United Group of Colleges - Shorkot City Campus</title>
+    <!-- Bootstrap CSS (Required for Admission/Contact Forms) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        /* CSS from styles.css */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+        :root {
+            --primary: #003366;
+            /* Deep Academic Blue */
+            --primary-light: #0056b3;
+            --secondary: #ffcc00;
+            /* Academic Gold/Yellow */
+            --text-dark: #222;
+            --text-light: #555;
+            --bg-light: #f4f7f6;
+            --white: #ffffff;
+            --shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--white);
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Typography & Utilities */
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            color: var(--primary);
+            margin-bottom: 2rem;
+            font-weight: 700;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 4px;
+            background: var(--secondary);
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 25px;
+            border-radius: 5px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: none;
+            text-decoration: none;
+        }
+
+        .btn-primary {
+            background: var(--secondary);
+            color: var(--black);
+            border-color: transparent;
+            /* Bootstrap override */
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-light);
+            color: var(--white) !important;
+            border-color: transparent;
+        }
+
+        .btn-cta {
+            background: var(--secondary);
+            color: var(--primary);
+            font-size: 1.1rem;
+            padding: 12px 30px;
+            border-radius: 30px;
+            box-shadow: 0 4px 10px rgba(255, 204, 0, 0.4);
+            text-decoration: none;
+        }
+
+        .btn-cta:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(255, 204, 0, 0.6);
+            color: var(--primary);
+        }
+
+        /* Header */
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            color: var(--primary);
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .logo img {
+            height: 60px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .logo-text h1 {
+            font-size: 1.2rem;
+            font-weight: 700;
+            line-height: 1.2;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin: 0;
+        }
+
+        .logo-text span {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+            margin: 0;
+        }
+
+        .nav-links a {
+            font-weight: 500;
+            color: var(--primary);
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--secondary);
+        }
+
+        .menu-toggle {
+            display: none;
+            font-size: 1.5rem;
+            color: var(--primary);
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #f0f4f8 0%, #ffffff 100%);
+            overflow: hidden;
+        }
+
+        .hero-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .hero-text h1 {
+            font-size: 3.5rem;
+            color: var(--primary);
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero-text .highlight {
+            color: var(--secondary);
+            text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.1);
+        }
+
+        .hero-text .sub-heading {
+            font-size: 1.5rem;
+            color: var(--text-light);
+            margin-bottom: 30px;
+            font-weight: 500;
+            border-left: 5px solid var(--secondary);
+            padding-left: 15px;
+        }
+
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .hero-image img {
+            max-width: 100%;
+            border-radius: 20px;
+            filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.1));
+        }
+
+        /* Admissions Section */
+        .admissions {
+            padding: 80px 0;
+            background: var(--white);
+        }
+
+        .programs-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .program-card {
+            background: var(--primary);
+            color: var(--white);
+            padding: 20px 30px;
+            border-radius: 10px;
+            min-width: 200px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+            box-shadow: var(--shadow);
+            border-bottom: 5px solid rgba(0, 0, 0, 0.2);
+        }
+
+        .program-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .program-card h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin: 0;
+        }
+
+        .card-medical {
+            background: #e63946;
+        }
+
+        .card-engineering {
+            background: #457b9d;
+        }
+
+        .card-ics {
+            background: #2a9d8f;
+        }
+
+        .card-icom {
+            background: #f4a261;
+            color: #222;
+        }
+
+        .card-fa {
+            background: #9b2226;
+        }
+
+        /* BS Programs */
+        .bs-programs {
+            padding: 80px 0;
+            background: var(--bg-light);
+        }
+
+        .bs-grid {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .bs-card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            width: 300px;
+            transition: all 0.3s;
+            border-top: 5px solid var(--primary);
+        }
+
+        .bs-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .bs-card i {
+            font-size: 3rem;
+            color: var(--secondary);
+            margin-bottom: 20px;
+        }
+
+        .bs-card h3 {
+            color: var(--primary);
+            font-size: 1.3rem;
+        }
+
+        /* Highlights */
+        .highlights {
+            padding: 80px 0;
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        .highlights .section-title {
+            color: var(--white);
+        }
+
+        .highlights .section-title::after {
+            background: var(--white);
+        }
+
+        .highlights-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .highlight-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px 20px;
+            border-radius: 50px;
+        }
+
+        .highlight-item i {
+            color: var(--secondary);
+            font-size: 1.2rem;
+        }
+
+        /* Gallery */
+        .gallery {
+            padding: 80px 0;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-grid img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .gallery-grid img:hover {
+            transform: scale(1.03);
+        }
+
+        /* Footer */
+        .footer {
+            background: #111;
+            color: #eee;
+            padding: 60px 0 20px;
+            text-align: center;
+        }
+
+        .footer-info h3 {
+            color: var(--secondary);
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+        }
+
+        .footer-info p {
+            color: #aaa;
+            margin-bottom: 20px;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 30px;
+            align-items: center;
+        }
+
+        .contact-details p {
+            color: var(--white);
+            margin: 0;
+            font-size: 1.1rem;
+        }
+
+        .contact-details i {
+            color: var(--secondary);
+            margin-right: 10px;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .social-icons a {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            transition: 0.3s;
+            text-decoration: none;
+            color: #eee;
+        }
+
+        .social-icons a:hover {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        .copyright {
+            border-top: 1px solid #333;
+            padding-top: 20px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        /* Admission/Form Styles */
+        .admission-section {
+            padding: 60px 0;
+            background: var(--bg-light);
+        }
+
+        .form-wrapper {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            max-width: 900px;
+            margin: 0 auto;
+            border-top: 5px solid var(--primary);
+        }
+
+        .form-heading {
+            color: var(--primary);
+            font-size: 1.3rem;
+            margin-bottom: 25px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+            margin-top: 30px;
+        }
+
+        .form-heading i {
+            margin-right: 10px;
+            color: var(--secondary);
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .full-width {
+            grid-column: 1 / -1;
+        }
+
+        .form-actions {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .submit-btn {
+            width: 60%;
+            padding: 15px;
+            font-size: 1.2rem;
+            border-radius: 50px;
+        }
+
+        /* Team Section */
+        .team {
+            padding: 80px 0;
+            background: var(--bg-light);
+        }
+
+        .team-grid {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .team-card {
+            background: var(--white);
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            width: 250px;
+            transition: transform 0.3s;
+            border-bottom: 4px solid var(--secondary);
+        }
+
+        .team-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .team-card img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border: 3px solid var(--primary);
+        }
+
+        /* Location */
+        .location-section {
+            padding: 80px 0;
+            background: var(--white);
+            text-align: center;
+        }
+
+        .map-container {
+            width: 100%;
+            max-width: 1000px;
+            height: 400px;
+            margin: 30px auto 0;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            border: 5px solid var(--white);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* One Page Scroll Offsets for Sticky Header */
+        div[id] {
+            scroll-margin-top: 90px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 15px;
+            }
+
+            .menu-toggle {
+                display: block;
+                position: absolute;
+                right: 20px;
+                top: 25px;
+            }
+
+            .nav-links {
+                display: none;
+                width: 100%;
+                flex-direction: column;
+                padding-top: 20px;
+                gap: 15px;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .hero-content {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding-top: 0;
+            }
+
+            .hero-text h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero-text .sub-heading {
+                border-left: none;
+                border-bottom: 3px solid var(--secondary);
+                padding-left: 0;
+                display: inline-block;
+            }
+
+            .hero-image {
+                justify-content: center;
+            }
+
+            .programs-grid {
+                flex-direction: column;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .submit-btn {
+                width: 100%;
+            }
+
+            div[id] {
+                scroll-margin-top: 150px;
+                /* Larger offset for mobile menu if needed */
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container navbar">
+            <a href="#home" class="logo">
+                <img src="images/download.jfif" alt="UGC Logo">
+                <div class="logo-text">
+                    <h1>The United Group of Colleges</h1>
+                    <span>Shorkot City Campus</span>
+                </div>
+            </a>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#affiliation">Affiliation</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#admission" class="btn btn-primary text-white" style="color: white;">Apply Now</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- === HOME SECTION === -->
+    <div id="home">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1>Journey to <span class="highlight">Excellence</span> Begins Here</h1>
+                    <p class="sub-heading">Admissions Open 2025–27</p>
+                    <a href="#admission" class="btn btn-cta">Apply for Admission</a>
+                </div>
+                <div class="hero-image">
+                    <img src="images/hero-graduate.png" alt="Graduate Student">
+                </div>
+            </div>
+        </section>
+
+        <!-- Admissions Section -->
+        <section class="admissions">
+            <div class="container">
+                <h2 class="section-title">Admissions Open</h2>
+                <div class="programs-grid">
+                    <div class="program-card card-medical" onclick="location.href='#programs'">
+                        <h3>F.Sc Pre-Medical</h3>
+                    </div>
+                    <div class="program-card card-engineering" onclick="location.href='#programs'">
+                        <h3>F.Sc Pre-Engineering</h3>
+                    </div>
+                    <div class="program-card card-ics" onclick="location.href='#programs'">
+                        <h3>ICS</h3>
+                    </div>
+                    <div class="program-card card-icom" onclick="location.href='#programs'">
+                        <h3>I.Com</h3>
+                    </div>
+                    <div class="program-card card-fa" onclick="location.href='#programs'">
+                        <h3>FA (IT)</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BS Programs Section -->
+        <section class="bs-programs">
+            <div class="container">
+                <h2 class="section-title">BS Programs – 4 Years Program</h2>
+                <div class="bs-grid">
+                    <div class="bs-card">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>BS Computing / IT</h3>
+                    </div>
+                    <div class="bs-card">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>BS Business / Commerce</h3>
+                    </div>
+                    <div class="bs-card">
+                        <i class="fas fa-book-open"></i>
+                        <h3>Related Bachelor Programs</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key Highlights -->
+        <section class="highlights">
+            <div class="container">
+                <h2 class="section-title">Why Choose Us?</h2>
+                <div class="highlights-list">
+                    <div class="highlight-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Highly Qualified Faculty</span>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Digital & Modern Learning System</span>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Personality & Skill Development</span>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Scholarships Available</span>
+                    </div>
+                    <div class="highlight-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Affordable Tuition Fee</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Student Life / Gallery -->
+        <section class="gallery">
+            <div class="container">
+                <h2 class="section-title">Campus Life</h2>
+                <div class="gallery-grid">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzJHBvL8e0QJEYyLVL1UlPaaJL9bBMtYJzFbGOqqGG-0QUg5l02CEO4A1Cbrz9OoTd-pyrSulvpv4QweiWbT15hkvunF3iS4Mqf0ML47zk97cv6rvzRsMbXwQmLbXso5MR5G48c9w=s680-w680-h510-rw"
+                        alt="Classroom">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSxQLR7oNngpk668jTInDExxqDqknq_Wniv70hNeH1-vw7NfUMiet_sXYD1pYc9D9D-wOD-ZHKOztCXV1P9bgzjiqDdw_zSiQzcJ8vtV7RnD4GXZfn-ASm2dktl9bTsota76wKwS2g=s680-w680-h510-rw"
+                        alt="Discussion" style="filter: hue-rotate(15deg);">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSw5cjZE7fMsMfX6j8Qj8CN82eUJsZgx7ej_owMOn9SB2e0PzoR4xtXUP693jKjkVUUfKBVnivKUDYj8R96aCW5E6uZJMn8I3hZ1JNFr9hkS5tTdx2h7dKQW236vFjuYlsN3tIazQQ=s680-w680-h510-rw"
+                        style="filter: sepia(30%);">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwKSA_LbyMualT_dnEf8sbAo2Uj6LA_TUbSWM6WhbQ17uXcwPgnm5iia-eoyz-67lQCEs8tZFcbPOMXI50so7N93hyxX8ihOsWRjR_kB7spaQTKb-we0aP87vQatQ-XYgUxvXA=s680-w680-h510-rw"
+                        style="filter: sepia(30%);">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSprAROXK044Sel3uOlCoy2Ar1ALolATe_x4Q&s"
+                        style="filter: sepia(30%);">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdYXaOhR9SS7uhS2F3ReuY_XZ4nqsZX-3jgA&s"
+                        style="filter: sepia(30%);">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJmhzHz4IFImkQjuio0HzBZwxiaZFI15Jw9A&s"
+                        style="filter: sepia(30%);">
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section class="team">
+            <div class="container">
+                <h2 class="section-title">Meet Our Team</h2>
+                <div class="team-grid">
+                    <div class="team-card">
+                        <img src="images/sir%20mujtaba.jpeg" alt="Director">
+                        <h3>Sir Mujtaba</h3>
+                        <p>Director</p>
+                    </div>
+                    <div class="team-card">
+                        <img src="file:///D:/SUBline%20Text/antigravty/images/sir%20wajahat.jpeg" alt="Admin">
+                        <h3>Sir Wajahat</h3>
+                        <p>Head of Administration</p>
+                    </div>
+                    <div class="team-card">
+                        <img src="images/sir%20fasial.jpeg" alt="Principal">
+                        <h3>Sir Fasial</h3>
+                        <p>Principal</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location Section -->
+        <section class="location-section">
+            <div class="container">
+                <h2 class="section-title">Our Location</h2>
+                <p>Visit us at our campus in Shorkot.</p>
+                <div class="map-container">
+                    <iframe src="https://maps.google.com/maps?q=30.824684,72.085567&z=17&output=embed" width="600"
+                        height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- === AFFILIATION SECTION === -->
+    <div id="affiliation">
+        <!-- Page Header -->
+        <section class="hero" style="min-height: 40vh; height: auto;">
+            <div class="container hero-content" style="justify-content: center; text-align: center;">
+                <div class="hero-text">
+                    <h1>Our <span class="highlight">Affiliation</span></h1>
+                    <p class="sub-heading" style="border: none; padding: 0;">Partners in Excellence</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <section class="admission-section">
+            <div class="container">
+                <div class="form-wrapper" style="max-width: 1000px;">
+                    <div class="text-center mb-5">
+                        <h2 class="section-title">Affiliated with GC University [GCUF]</h2>
+                        <p class="lead mt-3">We are proud to announce that our BS Programs are affiliated with
+                            Government College University (GC University).</p>
+                    </div>
+
+                    <div class="row align-items-center">
+                        <div class="col-md-5 text-center mb-4 mb-md-0">
+                            <div style="font-size: 8rem; color: var(--primary);">
+                                <i class="fas fa-university"></i>
+                            </div>
+                        </div>
+                        <div class="col-md-7">
+                            <h3>About the Affiliation</h3>
+                            <p>The United Group of Colleges, Shorkot City Campus, has established a strong academic
+                                partnership with GC University to offer high-quality 4-year BS degree programs. This
+                                affiliation ensures that our students receive a globally recognized degree and follow
+                                the HEC-approved curriculum.</p>
+
+                            <h4 class="mt-4">Why This Matters:</h4>
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>
+                                    <strong>Recognized Degree:</strong> Your degree will be awarded by GC University,
+                                    one of the most prestigious institutions in Pakistan.</li>
+                                <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> <strong>Quality
+                                        Education:</strong> We follow the same rigorous academic standards and
+                                    curriculum as the main campus.</li>
+                                <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i> <strong>Better
+                                        Career Opportunities:</strong> A degree from an affiliated university opens
+                                    doors to better job prospects and higher education.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="mt-5 text-center">
+                        <h3>Affiliated Programs</h3>
+                        <div class="row justify-content-center mt-4">
+                            <div class="col-md-4 mb-3">
+                                <div class="p-3 border rounded shadow-sm h-100">
+                                    <i class="fas fa-laptop-code fa-2x mb-3" style="color: var(--primary);"></i>
+                                    <h5>BS Computing / IT</h5>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <div class="p-3 border rounded shadow-sm h-100">
+                                    <i class="fas fa-chart-line fa-2x mb-3" style="color: var(--primary);"></i>
+                                    <h5>BS Business / Commerce</h5>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <div class="p-3 border rounded shadow-sm h-100">
+                                    <i class="fas fa-book-open fa-2x mb-3" style="color: var(--primary);"></i>
+                                    <h5>Related Bachelor Programs</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- === PROGRAMS SECTION === -->
+    <div id="programs">
+        <!-- Page Header -->
+        <section class="hero" style="min-height: 40vh; height: auto;">
+            <div class="container hero-content" style="justify-content: center; text-align: center;">
+                <div class="hero-text">
+                    <h1>Our <span class="highlight">Academic Programs</span></h1>
+                    <p class="sub-heading" style="border: none; padding: 0;">Building a Future of Excellence</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Intermediate Programs Section -->
+        <section class="admissions">
+            <div class="container">
+                <h2 class="section-title">Intermediate Programs (Higher Secondary)</h2>
+                <div class="programs-grid">
+                    <div class="program-card card-medical">
+                        <h3>F.Sc Pre-Medical</h3>
+                        <p style="margin-top: 10px; color: #eee; font-size: 0.9rem;">11th & 12th Grade</p>
+                        <p style="color: #eee; font-size: 0.9rem;">Biology, Physics, Chemistry</p>
+                    </div>
+                    <div class="program-card card-engineering">
+                        <h3>F.Sc Pre-Engineering</h3>
+                        <p style="margin-top: 10px; color: #eee; font-size: 0.9rem;">11th & 12th Grade</p>
+                        <p style="color: #eee; font-size: 0.9rem;">Maths, Physics, Chemistry</p>
+                    </div>
+                    <div class="program-card card-ics">
+                        <h3>ICS</h3>
+                        <p style="margin-top: 10px; color: #eee; font-size: 0.9rem;">Computer Science</p>
+                        <p style="color: #eee; font-size: 0.9rem;">Physics / Statistics / Economics</p>
+                    </div>
+                    <div class="program-card card-fa">
+                        <h3>FA (Information Tech)</h3>
+                        <p style="margin-top: 10px; color: #eee; font-size: 0.9rem;">Humanities & IT</p>
+                        <p style="color: #eee; font-size: 0.9rem;">Computer Science, Education, etc.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bachelor Programs Section -->
+        <section class="bs-programs">
+            <div class="container">
+                <h2 class="section-title">Bachelor Programs (4 Years)</h2>
+                <div class="bs-grid">
+                    <div class="bs-card">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>BS Computer Science (BSCS)</h3>
+                        <p style="color: #666; margin-top: 10px;">Focus on software engineering, algorithms, and
+                            artificial intelligence.</p>
+                    </div>
+                    <div class="bs-card">
+                        <i class="fas fa-network-wired"></i>
+                        <h3>BS Information Technology</h3>
+                        <p style="color: #666; margin-top: 10px;">Specialized in network administration, cybersecurity,
+                            and IT systems management.</p>
+                    </div>
+                    <div class="bs-card">
+                        <i class="fas fa-book-open"></i>
+                        <h3>BS English</h3>
+                        <p style="color: #666; margin-top: 10px;">Explore literature, linguistics, and advanced
+                            communication skills.</p>
+                    </div>
+                    <div class="bs-card">
+                        <i class="fas fa-square-root-alt"></i>
+                        <h3>BS Mathematics</h3>
+                        <p style="color: #666; margin-top: 10px;">Advanced study of mathematical theories, statistics,
+                            and their modern applications.</p>
+                    </div>
+                    <div class="bs-card">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>BS Business / Commerce</h3>
+                        <p style="color: #666; margin-top: 10px;">Prepare for the corporate world with a solid
+                            foundation in finance, marketing, and management.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="highlights" style="text-align: center;">
+            <div class="container">
+                <h2 class="section-title">Ready to Start?</h2>
+                <p style="color: white; margin-bottom: 30px; font-size: 1.1rem;">Take the first step towards your career
+                    today.</p>
+                <a href="#admission" class="btn btn-cta">Apply Online Now</a>
+            </div>
+        </section>
+    </div>
+
+    <!-- === CONTACT SECTION === -->
+    <div id="contact">
+        <!-- Page Header -->
+        <section class="hero" style="min-height: 40vh; height: auto;">
+            <div class="container hero-content" style="justify-content: center; text-align: center;">
+                <div class="hero-text">
+                    <h1>Contact <span class="highlight">Head Office</span></h1>
+                    <p class="sub-heading" style="border: none; padding: 0;">We are here to help you.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Info Section -->
+        <section class="admission-section">
+            <div class="container">
+                <div class="form-wrapper" style="max-width: 1000px;">
+                    <div class="form-grid" style="grid-template-columns: 1fr 1fr; align-items: start;">
+                        <!-- Contact Details -->
+                        <div style="padding-right: 20px;">
+                            <h2 class="section-title" style="text-align: left; font-size: 1.8rem;">Get in Touch</h2>
+                            <p style="margin-bottom: 30px; color: #555;">For any queries regarding admissions, programs,
+                                or general potential, feel free to contact our Head Office.</p>
+
+                            <div class="contact-details" style="color: #333; gap: 20px; align-items: flex-start;">
+                                <div style="display: flex; align-items: center; gap: 15px;">
+                                    <div
+                                        style="width: 50px; height: 50px; background: var(--bg-light); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                                        <i class="fas fa-phone-alt"
+                                            style="color: var(--primary); font-size: 1.2rem;"></i>
+                                    </div>
+                                    <div>
+                                        <h4 style="margin: 0; color: var(--primary);">Phone Number</h4>
+                                        <p style="margin: 0; color: #555;">0301-6253213</p>
+                                        <p style="margin: 0; color: #555;">0307-4665764</p>
+                                    </div>
+                                </div>
+
+                                <div style="display: flex; align-items: center; gap: 15px;">
+                                    <div
+                                        style="width: 50px; height: 50px; background: #25D366; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                                        <i class="fab fa-whatsapp" style="color: white; font-size: 1.5rem;"></i>
+                                    </div>
+                                    <div>
+                                        <h4 style="margin: 0; color: var(--primary);">WhatsApp</h4>
+                                        <p style="margin: 0;"><a href="https://wa.me/923016253213"
+                                                style="color: #555;">Chat on WhatsApp</a></p>
+                                    </div>
+                                </div>
+
+                                <div style="display: flex; align-items: center; gap: 15px;">
+                                    <div
+                                        style="width: 50px; height: 50px; background: #1877F2; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                                        <i class="fab fa-facebook-f" style="color: white; font-size: 1.2rem;"></i>
+                                    </div>
+                                    <div>
+                                        <h4 style="margin: 0; color: var(--primary);">Facebook</h4>
+                                        <p style="margin: 0;"><a href="#" style="color: #555;">United Group of
+                                                Colleges</a></p>
+                                    </div>
+                                </div>
+
+                                <div style="display: flex; align-items: center; gap: 15px;">
+                                    <div
+                                        style="width: 50px; height: 50px; background: var(--bg-light); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                                        <i class="fas fa-map-marker-alt"
+                                            style="color: var(--secondary); font-size: 1.2rem;"></i>
+                                    </div>
+                                    <div>
+                                        <h4 style="margin: 0; color: var(--primary);">Head Office Address</h4>
+                                        <p style="margin: 0; color: #555;">Shorkot City Campus</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Contact Form -->
+                        <div>
+                            <h3 class="form-heading" style="margin-top: 0;">Send us a Message</h3>
+                            <form class="admission-form">
+                                <div class="form-group mb-3">
+                                    <label>Your Name</label>
+                                    <input type="text" class="form-control" placeholder="Enter your name" required>
+                                </div>
+                                <div class="form-group mb-3">
+                                    <label>Mobile Number</label>
+                                    <input type="tel" class="form-control" placeholder="Enter mobile number" required>
+                                </div>
+                                <div class="form-group mb-3">
+                                    <label>Message / Query</label>
+                                    <textarea class="form-control" rows="4" placeholder="How can we help you?"
+                                        required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                            </form>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- === ADMISSION SECTION === -->
+    <div id="admission">
+        <!-- Admission Form Section -->
+        <section class="admission-section">
+            <div class="container">
+                <div class="form-wrapper">
+                    <h2 class="section-title">Online Admission Form</h2>
+                    <p class="section-subtitle text-center">Join us for a brighter future. Please fill out the form
+                        below accurately.</p>
+
+                    <form class="admission-form">
+
+                        <!-- Student Info -->
+                        <h3 class="form-heading"><i class="fas fa-user-graduate"></i> Student Information</h3>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Student Name</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Father's Name</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label>CNIC / B-Form No</label>
+                                <input type="text" class="form-control" placeholder="xxxxx-xxxxxxx-x" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Date of Birth</label>
+                                <input type="date" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Gender</label>
+                                <select class="form-control">
+                                    <option>Select Gender</option>
+                                    <option>Male</option>
+                                    <option>Female</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Religion</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                        </div>
+
+                        <!-- Contact Info -->
+                        <h3 class="form-heading"><i class="fas fa-address-card"></i> Contact Details</h3>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Mobile No</label>
+                                <input type="tel" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Father's Mobile No</label>
+                                <input type="tel" class="form-control" required>
+                            </div>
+                            <div class="form-group full-width">
+                                <label>Email Address</label>
+                                <input type="email" class="form-control">
+                            </div>
+                            <div class="form-group full-width">
+                                <label>Permanent Address</label>
+                                <textarea class="form-control" rows="2" required></textarea>
+                            </div>
+                        </div>
+
+                        <!-- Academic Info -->
+                        <h3 class="form-heading"><i class="fas fa-book-reader"></i> Academic Details</h3>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Previous Qualification</label>
+                                <select class="form-control">
+                                    <option>Matriculation (Science)</option>
+                                    <option>Matriculation (Arts)</option>
+                                    <option>O-Levels</option>
+                                    <option>F.Sc Pre-Medical</option>
+                                    <option>F.Sc Pre-Engineering</option>
+                                    <option>ICS (Physics)</option>
+                                    <option>ICS (Stats)</option>
+                                    <option>I.Com</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Obtained Marks</label>
+                                <input type="number" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Total Marks</label>
+                                <input type="number" class="form-control" value="1100" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Board / School</label>
+                                <input type="text" class="form-control" required>
+                            </div>
+                        </div>
+
+                        <!-- Program Selection -->
+                        <h3 class="form-heading"><i class="fas fa-clipboard-check"></i> Program Selection</h3>
+                        <div class="form-group full-width">
+                            <label>Select Program to Apply</label>
+                            <select class="form-control program-select">
+                                <option value="">-- Select Program --</option>
+                                <option>F.Sc Pre-Medical</option>
+                                <option>F.Sc Pre-Engineering</option>
+                                <option>ICS (Physics)</option>
+                                <option>ICS (Stats)</option>
+                                <option>I.Com</option>
+                                <option>FA (IT)</option>
+                                <option>BS Computing / IT</option>
+                                <option>BS Business / Commerce</option>
+                            </select>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary submit-btn">Submit Application</button>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <section class="footer">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <h3>United Group of Colleges</h3>
+                <p>Shorkot City Campus</p>
+                <div class="contact-details">
+                    <p><i class="fas fa-map-marker-alt"></i>Shorkot City Campus</p>
+                    <p><i class="fas fa-phone"></i> 0301-6253213</p>
+                    <p><i class="fas fa-phone"></i> 0307-4665764</p>
+                </div>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 United Group of Colleges - Shorkot City Campus. All Rights Reserved.</p>
+        </div>
+    </section>
+
+    <script>
+        // Mobile Menu Toggle
+        function toggleMenu() {
+            const navLinks = document.querySelector('.nav-links');
+            navLinks.classList.toggle('active');
+        }
+
+        // Close menu when a link is clicked
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.querySelector('.nav-links').classList.remove('active');
+            });
+        });
+
+        // Animation on Scroll (Intersection Observer)
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                    observer.unobserve(entry.target); // Only animate once
+                }
+            });
+        }, observerOptions);
+
+        // Select elements to animate
+        const animatedElements = document.querySelectorAll(
+            '.hero-text, .hero-image, .section-title, .program-card, .bs-card, .highlight-item, .team-card, .form-wrapper, .map-container'
+        );
+
+        animatedElements.forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'all 0.6s ease-out';
+            observer.observe(el);
+        });
+
+        // Scroll Spy: Highlight active nav link on scroll
+        const sections = document.querySelectorAll('div[id]'); // Selects top-level wrappers like <div id="home">
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+
+            // Highlight the section that is currently in view
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                // Offset of 150px to trigger the highlight slightly before the section hits top
+                if (window.scrollY >= (sectionTop - 150)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            // Remove active class from all links, add to match
+            document.querySelectorAll('.nav-links a').forEach(a => {
+                a.classList.remove('active');
+                // Check if the link href contains the current section id (e.g. href="#home" contains "home")
+                if (a.getAttribute('href') === '#' + current) {
+                    a.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
