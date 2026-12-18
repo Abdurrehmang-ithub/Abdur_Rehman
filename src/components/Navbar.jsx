@@ -61,7 +61,7 @@ export default function Navbar() {
             </div>
             <div className="flex flex-col text-left">
               <span className="font-display font-bold text-sm text-white tracking-tight">
-                Abdurrehman
+                Abdur Rehman
               </span>
               <span className="text-[11px] text-slate-400 font-sans leading-none">
                 Web Developer

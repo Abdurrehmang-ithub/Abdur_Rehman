@@ -1,4 +1,4 @@
-# Abdurrehman — Web Developer Portfolio
+# Abdur Rehman — Web Developer Portfolio
 
 Personal developer portfolio showcasing full-stack web applications, enterprise management systems, and creative digital projects.
 

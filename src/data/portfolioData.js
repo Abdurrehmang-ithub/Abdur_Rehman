@@ -6,11 +6,11 @@
  */
 
 export const personalInfo = {
-  name: "Abdurrehman",
+  name: "Abdur Rehman",
   roleTitle: "Web Developer",
   monogram: "AR.",
   tagline: "Web Developer | Building Modern Digital Experiences Through Code & Creativity",
-  title: "Abdurrehman — Web Developer",
+  title: "Abdur Rehman — Web Developer",
   specialization: "Frontend & Full-Stack Web Development, Modern UI, Responsive Design",
   currentDegree: "BS Cyber Security",
   institution: "Air University, Bahu Campus, Shorkot Cantt",
@@ -21,7 +21,7 @@ export const personalInfo = {
   
   // Hero Section
   hero: {
-    greeting: "HELLO, I'M ABDURREHMAN — WEB DEVELOPER",
+    greeting: "HELLO, I'M ABDUR REHMAN — WEB DEVELOPER",
     headline: "Building Digital Experiences Through Code & Creativity.",
     subtext: "I'm a Computer Science and Cybersecurity student with a passion for web development, modern technology, and creating useful digital solutions.",
     identityTags: [

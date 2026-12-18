@@ -39,7 +39,7 @@ export default function Hero() {
             {/* Main Headline */}
             <div className="space-y-3">
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-display font-extrabold tracking-tight text-white leading-[1.08]">
-                Abdurrehman
+                Abdur Rehman
                 <span className="block text-xl sm:text-2xl lg:text-3xl font-normal text-slate-300 mt-2 font-sans">
                   Web Developer &amp; Computer Science Student
                 </span>
@@ -117,7 +117,7 @@ export default function Hero() {
                 {avatarUrl ? (
                   <img
                     src={avatarUrl}
-                    alt="Abdurrehman — Web Developer"
+                    alt="Abdur Rehman — Web Developer"
                     className="w-full h-full object-cover object-top"
                   />
                 ) : (
@@ -128,7 +128,7 @@ export default function Hero() {
                 
                 {/* Tasteful Corner Tag */}
                 <div className="absolute bottom-3 left-3 px-3 py-1 rounded-lg bg-[#090b11]/85 backdrop-blur-md border border-white/10 text-xs font-mono text-white">
-                  Abdurrehman &bull; Developer
+                  Abdur Rehman &bull; Developer
                 </div>
               </div>
 
